@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<!--
+  Site conceito do Vigor Grego. Feito a partir do modelo da skill Site de Produto (© 2026 Enzo Barbatto — Sparo).
+  Ideia: o mesmo pote atravessa o site e apresenta a família inteira de sabores.
+  Pico: da cena "cremoso" para os cartões, o pote pousa no cartão dele e os outros 7 saem de trás dele.
+  Movimento-assinatura: monte o seu (toca no ingrediente e ele cai no iogurte).
+  Teste sem ler: veja BRIEF.md.
+-->
+<html lang="pt-BR" data-mundo="1">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vigor Grego — site conceito, não oficial</title>
+  <meta name="description" content="Os sabores do iogurte Vigor Grego, do Tradicional às Frutas Vermelhas. Site conceito, não oficial.">
+  <meta name="theme-color" content="#1478CF">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="icon" href="img/morango.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght,SOFT@9..144,600,100&family=Fredoka:wght@600;700&family=Rubik:ital,wght@0,900;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="preload" as="image" href="img/pote-tradicional.webp">
+</head>
+<body>
+
+<nav class="menu" aria-label="Principal">
+  <a class="marca" href="#topo">VIGOR <span>Grego</span></a>
+  <div class="menu-links">
+    <a href="#linha">Sabores</a>
+    <a href="#monte">Monte o seu</a>
+    <a href="#destaque">Por dentro</a>
+  </div>
+  <a class="menu-selecao" href="#fecho">Sua seleção <b id="conta-selecao">0</b></a>
+  <a class="botao botao-acento" href="https://www.vigor.com.br/nossas-lojas" target="_blank" rel="noopener">Onde encontrar</a>
+</nav>
+
+<main>
+
+<!-- ============ CENA 1: a palavra GREGO, o pote na frente, o sabor muda o mundo inteiro ============ -->
+<header class="topo" id="topo" data-variante="1">
+  <div class="topo-fundo" aria-hidden="true">
+    <div class="topo-brilho"></div>
+    <div class="palavra">GREGO</div>
+    <div class="flutuantes ativo" data-v="1">
+      <!-- granola em volta do título: longe da câmera, quase parada -->
+      <div class="flut grao longe" style="--x:5%;--y:13%;--w:1.7;--d:6;--r:20deg"><img src="img/grao-2.webp" alt=""></div>
+      <div class="flut grao longe" style="--x:23%;--y:10.5%;--w:1.5;--d:5;--r:-30deg"><img src="img/grao-9.webp" alt=""></div>
+      <div class="flut grao longe" style="--x:41%;--y:9.5%;--w:1.6;--d:7;--r:60deg"><img src="img/grao-12.webp" alt=""></div>
+      <div class="flut grao longe so-pc" style="--x:53%;--y:10.5%;--w:1.4;--d:5;--r:10deg"><img src="img/grao-3.webp" alt=""></div>
+      <div class="flut grao longe" style="--x:63%;--y:9%;--w:1.6;--d:6;--r:-50deg"><img src="img/grao-7.webp" alt=""></div>
+      <div class="flut grao longe so-pc" style="--x:92.5%;--y:11%;--w:1.6;--d:6;--r:80deg"><img src="img/grao-10.webp" alt=""></div>
+      <div class="flut grao longe" style="--x:3%;--y:33%;--w:1.6;--d:6;--r:0deg"><img src="img/grao-4.webp" alt=""></div>
+      <div class="flut grao longe so-pc" style="--x:26%;--y:50%;--w:1.6;--d:7;--r:40deg"><img src="img/grao-5.webp" alt=""></div>
+      <div class="flut grao longe so-pc" style="--x:75%;--y:47%;--w:1.5;--d:6;--r:-20deg"><img src="img/grao-1.webp" alt=""></div>
+      <div class="flut grao longe so-pc" style="--x:31%;--y:16%;--w:1.4;--d:6;--r:100deg"><img src="img/grao-8.webp" alt=""></div>
+      <!-- granola no meio -->
+      <div class="flut grao medio" style="--x:17.5%;--y:17%;--w:2.5;--d:18;--r:15deg"><img src="img/grao-1.webp" alt=""></div>
+      <div class="flut grao medio so-pc" style="--x:12%;--y:27%;--w:2.1;--d:16;--r:-40deg"><img src="img/grao-8.webp" alt=""></div>
+      <div class="flut grao medio so-pc" style="--x:34%;--y:30%;--w:2.3;--d:20;--r:50deg"><img src="img/grao-1.webp" alt=""></div>
+      <div class="flut grao medio so-pc" style="--x:28%;--y:38%;--w:2;--d:17;--r:-15deg"><img src="img/grao-11.webp" alt=""></div>
+      <div class="flut grao medio so-pc" style="--x:66%;--y:23%;--w:2.2;--d:18;--r:70deg"><img src="img/grao-5.webp" alt=""></div>
+      <div class="flut grao medio" style="--x:71.5%;--y:34%;--w:2.3;--d:20;--r:-60deg"><img src="img/grao-1.webp" alt=""></div>
+      <div class="flut grao medio" style="--x:77.5%;--y:27%;--w:2.4;--d:22;--r:35deg"><img src="img/grao-12.webp" alt=""></div>
+      <div class="flut grao medio so-pc" style="--x:84%;--y:42%;--w:2.3;--d:20;--r:-10deg"><img src="img/grao-8.webp" alt=""></div>
+      <div class="flut grao medio so-pc" style="--x:13%;--y:44.5%;--w:2.3;--d:20;--r:30deg"><img src="img/grao-6.webp" alt=""></div>
+      <!-- frutas -->
+      <div class="flut fr-a" style="--d:34;--r:-8deg"><img src="img/morango.webp" alt=""></div>
+      <div class="flut fr-b" style="--d:22;--r:0deg"><img src="img/mirtilo.webp" alt=""></div>
+      <div class="flut fr-d" style="--d:80;--r:20deg"><img src="img/mirtilo.webp" alt=""></div>
+    </div>
+    <div class="flutuantes" data-v="2">
+      <div class="flut fr-a" style="--d:34;--r:-8deg"><img src="img/morango.webp" alt=""></div>
+      <div class="flut fr-b" style="--d:14;--r:15deg"><img src="img/framboesa.webp" alt=""></div>
+      <div class="flut fr-c" style="--d:28;--r:10deg"><img src="img/amora.webp" alt=""></div>
+      <div class="flut fr-d" style="--d:80;--r:-25deg"><img src="img/morango.webp" alt=""></div>
+      <div class="flut fr-e" style="--d:44;--r:-12deg"><img src="img/framboesa.webp" alt=""></div>
+    </div>
+    <div class="flutuantes" data-v="3">
+      <div class="flut fr-a" style="--d:34;--r:-6deg"><img src="img/manga.webp" alt=""></div>
+      <div class="flut fr-b" style="--d:14;--r:20deg"><img src="img/pessego.webp" alt=""></div>
+      <div class="flut fr-c" style="--d:28;--r:0deg"><img src="img/maracuja.webp" alt=""></div>
+      <div class="flut fr-d" style="--d:80;--r:-30deg"><img src="img/pessego.webp" alt=""></div>
+      <div class="flut fr-e" style="--d:44;--r:18deg"><img src="img/manga.webp" alt=""></div>
+    </div>
+    <div class="flutuantes" data-v="4">
+      <div class="flut fr-a" style="--d:34;--r:-12deg"><img src="img/mirtilo.webp" alt=""></div>
+      <div class="flut fr-b" style="--d:14;--r:60deg"><img src="img/mirtilo.webp" alt=""></div>
+      <div class="flut fr-c" style="--d:28;--r:120deg"><img src="img/mirtilo.webp" alt=""></div>
+      <div class="flut fr-d" style="--d:80;--r:-40deg"><img src="img/mirtilo.webp" alt=""></div>
+      <div class="flut fr-e" style="--d:44;--r:35deg"><img src="img/mirtilo.webp" alt=""></div>
+    </div>
+    <div class="faixa-curva"></div>
+  </div>
+
+  <!-- a vaga fica fora do .topo-fundo (que corta o que passa da borda): o pote viaja sem ser cortado -->
+  <div class="vaga" id="vaga">
+    <div class="viajante" id="viajante">
+      <img class="produto ativo" data-v="1" data-inteiro src="img/pote-tradicional.webp" alt="Pote aberto de Vigor Grego Tradicional">
+      <!-- o mesmo pote com mel: aparece por cima durante a viagem, porque no topo ele é sem mel -->
+      <img class="produto com-mel ativo" data-v="1" src="img/pote-tradicional-mel.webp" alt="">
+      <img class="produto" data-v="2" data-inteiro src="img/pote-frutas-vermelhas.webp" alt="Pote aberto de Vigor Grego Frutas Vermelhas">
+      <img class="produto" data-v="3" data-inteiro src="img/pote-frutas-amarelas.webp" alt="Pote aberto de Vigor Grego Frutas Amarelas">
+      <img class="produto" data-v="4" data-inteiro src="img/pote-blueberry.webp" alt="Pote aberto de Vigor Grego Blueberry">
+    </div>
+  </div>
+
+  <!-- perto da câmera: na frente do pote, maiores, desfocados e mais rápidos -->
+  <div class="topo-frente" aria-hidden="true">
+    <div class="flutuantes ativo" data-v="1">
+      <div class="flut grao perto so-pc" style="--x:3.5%;--y:41%;--w:3.6;--d:60;--r:25deg"><img src="img/grao-11.webp" alt=""></div>
+      <div class="flut grao perto so-pc" style="--x:78.5%;--y:8%;--w:3.8;--d:58;--r:-35deg"><img src="img/grao-4.webp" alt=""></div>
+      <div class="flut pegador" style="--d:84"><img src="img/pegador-mel.webp" alt=""></div>
+    </div>
+  </div>
+
+  <div class="topo-texto">
+    <h1 class="rotulo">Vigor Grego <span>· pote de 90 g</span></h1>
+    <div class="variante-textos">
+      <div class="variante-texto ativo" data-v="1">
+        <p class="variante-nome">Tradicional <em>puro e cremoso</em></p>
+        <p class="variante-desc">Ideal pra fazer suas próprias combinações e saborear do seu jeito.</p>
+      </div>
+      <div class="variante-texto nome-longo" data-v="2">
+        <p class="variante-nome">Frutas Vermelhas <em>morango, amora &amp;&nbsp;framboesa</em></p>
+        <p class="variante-desc">O grego cremoso com uma calda de três frutas vermelhas.</p>
+      </div>
+      <div class="variante-texto nome-longo" data-v="3">
+        <p class="variante-nome">Frutas Amarelas <em>manga, pêssego &amp;&nbsp;maracujá</em></p>
+        <p class="variante-desc">Uma combinação única de frutas amarelas na calda.</p>
+      </div>
+      <div class="variante-texto" data-v="4">
+        <p class="variante-nome">Blueberry <em>com calda da&nbsp;fruta</em></p>
+        <p class="variante-desc">A combinação do Vigor Grego com uma calda de blueberry.</p>
+      </div>
+    </div>
+    <div class="topo-acoes">
+      <a class="botao botao-acento" href="https://www.vigor.com.br/nossas-lojas" target="_blank" rel="noopener">Onde encontrar</a>
+    </div>
+  </div>
+
+  <div class="topo-lado">
+    <p class="lado-titulo">Quatro sabores <br>pra começar</p>
+    <div class="trocador" role="group" aria-label="Trocar o sabor em destaque">
+      <button type="button" data-v="1" data-cor="#1478CF" data-cor-luz="#62BDF8" aria-pressed="true"><img src="img/pote-tradicional.webp" alt=""><span>Tradicional</span></button>
+      <button type="button" data-v="2" data-cor="#D32839" data-cor-luz="#F9808A" aria-pressed="false"><img src="img/pote-frutas-vermelhas.webp" alt=""><span>Frutas Vermelhas</span></button>
+      <button type="button" data-v="3" data-cor="#F79A0E" data-cor-luz="#FFD35C" aria-pressed="false"><img src="img/pote-frutas-amarelas.webp" alt=""><span>Frutas Amarelas</span></button>
+      <button type="button" data-v="4" data-cor="#8A57D3" data-cor-luz="#C6A2F6" aria-pressed="false"><img src="img/pote-blueberry.webp" alt=""><span>Blueberry</span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ CENA 2: o MESMO pote desce inclinado e pousa aqui ============ -->
+<div class="trecho-mel" id="trecho-mel">
+<section class="apresenta" id="apresenta">
+  <div class="parada" id="parada-1" data-parada>
+    <img class="produto ativo" data-v="1" data-inteiro src="img/pote-tradicional.webp" alt="" loading="lazy">
+    <!-- o mel caindo: a rolagem escolhe o quadro (app.js). Sem JavaScript aparece direto o pote com mel -->
+    <canvas class="mel-quadros" id="mel-quadros" data-total="97" data-w="664" data-h="704" width="664" height="704" aria-hidden="true"></canvas>
+    <img class="produto mel-pronto ativo" data-v="1" src="img/pote-tradicional-mel.webp" alt="" loading="lazy">
+    <img class="produto" data-v="2" data-inteiro src="img/pote-frutas-vermelhas.webp" alt="" loading="lazy">
+    <img class="produto" data-v="3" data-inteiro src="img/pote-frutas-amarelas.webp" alt="" loading="lazy">
+    <img class="produto" data-v="4" data-inteiro src="img/pote-blueberry.webp" alt="" loading="lazy">
+    <div class="em-volta e1" data-revela="crescer">
+      <img class="" data-v="2" src="img/morango.webp" alt="" loading="lazy">
+      <img class="" data-v="3" src="img/manga.webp" alt="" loading="lazy">
+      <img class="" data-v="4" src="img/mirtilo.webp" alt="" loading="lazy">
+    </div>
+    <div class="em-volta e2" data-revela="crescer" data-atraso="120">
+      <img class="" data-v="2" src="img/amora.webp" alt="" loading="lazy">
+      <img class="" data-v="3" src="img/maracuja.webp" alt="" loading="lazy">
+      <img class="" data-v="4" src="img/mirtilo.webp" alt="" loading="lazy">
+    </div>
+  </div>
+  <div class="apresenta-texto">
+    <h2 class="titulo tinta" data-letras>Ultragostoso e <em>ultracremoso.</em></h2>
+    <p class="mao" data-revela="surgir" data-atraso="250">um potinho para cada momento</p>
+    <ul class="pontos">
+      <li data-revela="subir"><strong>No café da manhã</strong><span>com frutas e cereais</span></li>
+      <li data-revela="subir" data-atraso="120"><strong>No lanche da tarde</strong><span>direto do pote</span></li>
+      <li data-revela="subir" data-atraso="240"><strong>Na sobremesa</strong><span>com a calda que você gosta</span></li>
+    </ul>
+  </div>
+</section>
+</div>
+
+<!-- ============ CENA 3: o pote pousa no cartão dele; os outros saem de trás dele ============ -->
+<section class="linha" id="linha">
+  <div class="linha-topo">
+    <h2 class="titulo tinta" data-letras>Escolha o seu</h2>
+    <p class="mao" data-revela="surgir" data-atraso="250">tem um pra cada vontade</p>
+  </div>
+  <div class="cartoes fileira-unica">
+    <article class="cartao" style="--cor:#1478CF" data-lider="1">
+      <div class="cartao-produto">
+        <div class="voo">
+          <div class="pote">
+            <img src="img/pote-tradicional-mel.webp" alt="Pote aberto de Vigor Grego Tradicional" data-inteiro>
+          </div>
+          <img class="solto solto-mel" src="img/pegador-mel.webp" alt="">
+        </div>
+      </div>
+      <p class="cartao-linha">4,7 g de proteína</p>
+      <h3>Tradicional</h3>
+      <p>Pra fazer suas próprias combinações.</p>
+      <button type="button" class="mais" data-item="Tradicional" aria-pressed="false" aria-label="Pôr Tradicional na seleção"></button>
+    </article>
+    <article class="cartao" style="--cor:#D32839" data-lider="2">
+      <div class="cartao-produto">
+        <div class="voo">
+          <div class="pote">
+            <img src="img/pote-frutas-vermelhas.webp" alt="Pote aberto de Vigor Grego Frutas Vermelhas" data-inteiro>
+          </div>
+          <img class="solto" src="img/framboesa.webp" alt="">
+        </div>
+      </div>
+      <p class="cartao-linha">4,1 g de proteína</p>
+      <h3>Frutas Vermelhas</h3>
+      <p>Calda com morango, amora e framboesa.</p>
+      <button type="button" class="mais" data-item="Frutas Vermelhas" aria-pressed="false" aria-label="Pôr Frutas Vermelhas na seleção"></button>
+    </article>
+    <article class="cartao claro" style="--cor:#F9A51E" data-lider="3">
+      <div class="cartao-produto">
+        <div class="voo">
+          <div class="pote">
+            <img src="img/pote-frutas-amarelas.webp" alt="Pote aberto de Vigor Grego Frutas Amarelas" data-inteiro>
+          </div>
+          <img class="solto" src="img/manga.webp" alt="">
+        </div>
+      </div>
+      <p class="cartao-linha">4,1 g de proteína</p>
+      <h3>Frutas Amarelas</h3>
+      <p>Calda com manga, pêssego e maracujá.</p>
+      <button type="button" class="mais" data-item="Frutas Amarelas" aria-pressed="false" aria-label="Pôr Frutas Amarelas na seleção"></button>
+    </article>
+    <article class="cartao" style="--cor:#8A57D3" data-lider="4">
+      <div class="cartao-produto">
+        <div class="voo">
+          <div class="pote">
+            <img src="img/pote-blueberry.webp" alt="Pote aberto de Vigor Grego Blueberry" data-inteiro>
+          </div>
+          <img class="solto" src="img/mirtilo.webp" alt="">
+        </div>
+      </div>
+      <p class="cartao-linha">4,2 g de proteína</p>
+      <h3>Blueberry</h3>
+      <p>Com calda de blueberry.</p>
+      <button type="button" class="mais" data-item="Blueberry" aria-pressed="false" aria-label="Pôr Blueberry na seleção"></button>
+    </article>
+    <article class="cartao" style="--cor:#C5376A">
+      <div class="cartao-produto">
+        <div class="voo">
+          <div class="pote">
+            <img src="img/pote-morango-e-baunilha.webp" alt="Pote aberto de Vigor Grego Morango" data-inteiro>
+          </div>
+          <img class="solto" src="img/morango.webp" alt="">
+        </div>
+      </div>
+      <p class="cartao-linha">4,5 g de proteína</p>
+      <h3>Morango</h3>
+      <p>Morango com sabor baunilha.</p>
+      <button type="button" class="mais" data-item="Morango" aria-pressed="false" aria-label="Pôr Morango na seleção"></button>
+    </article>
+    <article class="cartao claro" style="--cor:#D9B592">
+      <div class="cartao-produto">
+        <div class="voo">
+          <div class="pote">
+            <img src="img/pote-flocos-de-chocolate.webp" alt="Pote aberto de Vigor Grego Flocos" data-inteiro>
+          </div>
+          <img class="solto" src="img/chocolate.webp" alt="">
+        </div>
+      </div>
+      <p class="cartao-linha">4,4 g de proteína</p>
+      <h3>Flocos</h3>
+      <p>Com raspas de chocolate.</p>
+      <button type="button" class="mais" data-item="Flocos" aria-pressed="false" aria-label="Pôr Flocos na seleção"></button>
+    </article>
+    <article class="cartao" style="--cor:#1C8040">
+      <div class="cartao-produto">
+        <div class="voo">
+          <div class="pote">
+            <img src="img/pote-torta-de-limao.webp" alt="Pote aberto de Vigor Grego Torta de Limão" data-inteiro>
+          </div>
+          <img class="solto" src="img/limao.webp" alt="">
+        </div>
+      </div>
+      <p class="cartao-linha">4,5 g de proteína</p>
+      <h3>Torta de Limão</h3>
+      <p>Com raspas de limão.</p>
+      <button type="button" class="mais" data-item="Torta de Limão" aria-pressed="false" aria-label="Pôr Torta de Limão na seleção"></button>
+    </article>
+    <article class="cartao" style="--cor:#5D6420">
+      <div class="cartao-produto">
+        <div class="voo">
+          <div class="pote">
+            <img src="img/pote-pistache.webp" alt="Pote aberto de Vigor Grego Pistache" data-inteiro>
+          </div>
+          <img class="solto" src="img/pistache.webp" alt="">
+        </div>
+      </div>
+      <p class="cartao-linha">4,5 g de proteína</p>
+      <h3>Pistache</h3>
+      <p>Edição limitada, sabor pistache.</p>
+      <button type="button" class="mais" data-item="Pistache" aria-pressed="false" aria-label="Pôr Pistache na seleção"></button>
+    </article>
+  </div>
+</section>
+
+<!-- ============ CENA 4: monte o seu ============ -->
+<section class="monte" id="monte">
+  <div class="monte-palavra" aria-hidden="true"><span>COMBINA
+    <!-- as frutas descem com a rolagem até aqui e seguem o mouse (--d = quanto cada uma anda) -->
+    <i class="cai cai-1" style="--d:40"><img src="img/morango.webp" alt=""></i><i class="cai cai-2" style="--d:16"><img src="img/mirtilo.webp" alt=""></i><i class="cai cai-3" style="--d:28"><img src="img/maracuja.webp" alt=""></i><i class="cai cai-4" style="--d:60"><img src="img/pistache.webp" alt=""></i></span></div>
+  <div class="monte-grade">
+    <div class="monte-produto">
+      <img class="fundo ativo" data-v="1" src="img/pote-tradicional-mel.webp" alt="Pote aberto de Vigor Grego Tradicional" data-inteiro>
+      <img class="fundo" data-v="2" src="img/pote-frutas-vermelhas.webp" alt="Pote aberto de Vigor Grego Frutas Vermelhas" data-inteiro>
+      <img class="fundo" data-v="3" src="img/pote-frutas-amarelas.webp" alt="Pote aberto de Vigor Grego Frutas Amarelas" data-inteiro>
+      <img class="fundo" data-v="4" src="img/pote-blueberry.webp" alt="Pote aberto de Vigor Grego Blueberry" data-inteiro>
+      <!-- os itens caem no iogurte, atrás da borda da frente do pote -->
+      <div class="monte-zona" id="monte-zona" aria-hidden="true"></div>
+      <img class="frente ativo" data-v="1" src="img/frente-tradicional-mel.webp" alt="">
+      <img class="frente" data-v="2" src="img/frente-frutas-vermelhas.webp" alt="">
+      <img class="frente" data-v="3" src="img/frente-frutas-amarelas.webp" alt="">
+      <img class="frente" data-v="4" src="img/frente-blueberry.webp" alt="">
+    </div>
+    <div class="monte-lado">
+      <h2 class="titulo tinta" data-letras>Monte o seu</h2>
+      <p class="mao" data-revela="surgir" data-atraso="250">toque e veja cair no pote</p>
+      <div class="opcoes" role="group" aria-label="Escolha o que pôr no iogurte">
+        <button type="button" data-img="img/morango.webp" data-nome="morango"><img src="img/morango.webp" alt="" loading="lazy">Morango</button>
+        <button type="button" data-img="img/mirtilo.webp" data-nome="blueberry"><img src="img/mirtilo.webp" alt="" loading="lazy">Blueberry</button>
+        <button type="button" data-img="img/maracuja.webp" data-nome="maracujá"><img src="img/maracuja.webp" alt="" loading="lazy">Maracujá</button>
+        <button type="button" data-img="img/framboesa.webp" data-nome="framboesa"><img src="img/framboesa.webp" alt="" loading="lazy">Framboesa</button>
+        <button type="button" data-img="img/banana.webp" data-nome="banana"><img src="img/banana.webp" alt="" loading="lazy">Banana</button>
+        <button type="button" data-img="img/pistache.webp" data-nome="pistache"><img src="img/pistache.webp" alt="" loading="lazy">Pistache</button>
+        <button type="button" data-img="img/granola.webp" data-nome="granola"><img src="img/granola.webp" alt="" loading="lazy">Granola</button>
+        <button type="button" data-img="img/mel.webp" data-nome="mel"><img src="img/mel.webp" alt="" loading="lazy">Mel</button>
+        <button type="button" data-img="img/chocolate.webp" data-nome="chocolate"><img src="img/chocolate.webp" alt="" loading="lazy">Chocolate</button>
+      </div>
+      <p class="monte-resumo" aria-live="polite"><span>Seu grego:</span> <b id="monte-texto" data-base="Tradicional">Tradicional, puro</b></p>
+      <div class="monte-acoes">
+        <button type="button" class="botao botao-escuro" id="monte-guardar">Pôr na seleção</button>
+        <button type="button" class="botao botao-fio-escuro" id="monte-limpar">Começar de novo</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ faixas cruzadas: frases e sabores passando (só enfeite: os nomes já estão nos cartões) ============ -->
+<div class="faixas" aria-hidden="true">
+  <div class="faixa faixa-amarela">
+    <div class="faixa-trilho">
+      <span class="faixa-grupo"><b>Ultra Gostoso e Ultra Cremoso</b><i></i><b>Combina com tudo</b><i></i><b>Difícil é dividir</b><i></i><b>Ultra Gostoso e Ultra Cremoso</b><i></i><b>Combina com tudo</b><i></i><b>Difícil é dividir</b><i></i></span>
+      <span class="faixa-grupo"><b>Ultra Gostoso e Ultra Cremoso</b><i></i><b>Combina com tudo</b><i></i><b>Difícil é dividir</b><i></i><b>Ultra Gostoso e Ultra Cremoso</b><i></i><b>Combina com tudo</b><i></i><b>Difícil é dividir</b><i></i></span>
+    </div>
+  </div>
+  <div class="faixa faixa-azul">
+    <div class="faixa-trilho">
+      <span class="faixa-grupo"><b>Tradicional</b><i></i><b>Frutas Vermelhas</b><i></i><b>Frutas Amarelas</b><i></i><b>Blueberry</b><i></i><b>Morango</b><i></i><b>Flocos</b><i></i><b>Torta de Limão</b><i></i><b>Pistache</b><i></i></span>
+      <span class="faixa-grupo"><b>Tradicional</b><i></i><b>Frutas Vermelhas</b><i></i><b>Frutas Amarelas</b><i></i><b>Blueberry</b><i></i><b>Morango</b><i></i><b>Flocos</b><i></i><b>Torta de Limão</b><i></i><b>Pistache</b><i></i></span>
+    </div>
+  </div>
+</div>
+
+<!-- ============ CENA 5: por dentro ============ -->
+<section class="destaque" id="destaque" data-presa data-telas="2.4" data-etapas="4">
+  <div class="palco">
+    <div class="destaque-miolo">
+      <div class="destaque-texto">
+        <p class="cartao-linha">Vigor Grego Tradicional</p>
+        <h2 class="titulo">O que tem <em>por dentro</em></h2>
+        <p class="mao">o mais cremoso, difícil é dividir</p>
+        <ul class="acende">
+          <li>Leite e creme de leite</li>
+          <li>Fermento lácteo</li>
+          <li>4,7 g de proteína</li>
+          <li>90 g por pote</li>
+        </ul>
+      </div>
+      <div class="destaque-produto">
+        <img src="img/pote-tradicional-mel.webp" alt="Pote aberto de Vigor Grego Tradicional" data-inteiro loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CENA 6: fecho ============ -->
+<section class="fecho" id="fecho">
+  <h2 class="titulo" data-letras>Vigor Grego <em>na sua geladeira</em></h2>
+  <div class="geladeira">
+    <div class="gel gel-1" data-revela="subir" data-atraso="0">
+      <img class="gel-sombra" style="--d:-14" src="img/pote-frutas-vermelhas.webp" alt="" aria-hidden="true" loading="lazy">
+      <img class="gel-pote" style="--d:14" src="img/pote-frutas-vermelhas.webp" alt="Pote aberto de Vigor Grego Frutas Vermelhas" data-inteiro loading="lazy">
+      <span class="gel-fruta" aria-hidden="true"><img class="gel-sombra" style="--d:-29" src="img/morango.webp" alt="" loading="lazy"><i style="--d:58"><img src="img/morango.webp" alt="" loading="lazy"></i></span>
+    </div>
+    <div class="gel gel-2" data-revela="subir" data-atraso="130">
+      <img class="gel-sombra" style="--d:-24" src="img/pote-frutas-amarelas.webp" alt="" aria-hidden="true" loading="lazy">
+      <img class="gel-pote" style="--d:24" src="img/pote-frutas-amarelas.webp" alt="Pote aberto de Vigor Grego Frutas Amarelas" data-inteiro loading="lazy">
+      <span class="gel-fruta" aria-hidden="true"><img class="gel-sombra" style="--d:-22" src="img/maracuja.webp" alt="" loading="lazy"><i style="--d:44"><img src="img/maracuja.webp" alt="" loading="lazy"></i></span>
+    </div>
+    <div class="gel gel-3" data-revela="subir" data-atraso="260">
+      <img class="gel-sombra" style="--d:-14" src="img/pote-blueberry.webp" alt="" aria-hidden="true" loading="lazy">
+      <img class="gel-pote" style="--d:14" src="img/pote-blueberry.webp" alt="Pote aberto de Vigor Grego Blueberry" data-inteiro loading="lazy">
+      <span class="gel-fruta" aria-hidden="true"><img class="gel-sombra" style="--d:-35" src="img/mirtilo.webp" alt="" loading="lazy"><i style="--d:70"><img src="img/mirtilo.webp" alt="" loading="lazy"></i></span>
+    </div>
+  </div>
+  <p class="fecho-selecao" id="fecho-selecao" aria-live="polite">Sua seleção está vazia. Toque no + de um sabor pra guardar.</p>
+  <div class="fecho-acoes">
+    <a class="botao botao-acento" href="https://www.vigor.com.br/nossas-lojas" target="_blank" rel="noopener">Onde encontrar</a>
+    <button type="button" class="botao botao-fio" id="copiar-selecao">Copiar minha seleção</button>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="rodape-colunas">
+    <div>
+      <p class="marca">VIGOR <span>Grego</span></p>
+      <p>Ultragostoso e ultracremoso.</p>
+    </div>
+    <div>
+      <h3>Sabores</h3>
+      <a href="#linha">Os 8 sabores</a><a href="#monte">Monte o seu</a><a href="https://www.vigor.com.br/" target="_blank" rel="noopener">Site oficial da Vigor</a>
+    </div>
+    <div>
+      <h3>Aviso</h3>
+      <p class="aviso">Site conceito, não oficial, feito para demonstração e sem ligação com a Vigor. Os potes, o iogurte e os ingredientes são imagens ilustrativas geradas com IA. A embalagem real é diferente.</p>
+    </div>
+  </div>
+  <div class="rodape-palavra" aria-hidden="true">VIGOR<img class="iogurte" src="img/iogurte/iogurte.webp" width="2268" height="784" alt="" loading="lazy" decoding="async"></div>
+</footer>
+
+<div class="recado" id="recado" role="status" aria-live="polite"></div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
